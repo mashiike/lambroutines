@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.4](https://github.com/mashiike/lambroutines/compare/v0.0.3...v0.0.4) - 2026-12-09
+
+- build(deps): Bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/mashiike/lambroutines/pull/16
+
 ## [v0.0.3](https://github.com/mashiike/lambroutines/compare/v0.0.2...v0.0.3) - 2026-11-26
 
 - fix: recover panics in background Go tasks and add WithErrorHandler by @mashiike in https://github.com/mashiike/lambroutines/pull/7
